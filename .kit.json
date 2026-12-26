@@ -40,12 +40,25 @@
       }
     },
     "maquina": {
-      "versao": 1,
+      "versao": 2,
       "arquivos": {
-        "AGENTS.md#maquina": "7e7c25fdab74d23b",
-        "AGENTS.md#maquina@kit": "7e7c25fdab74d23b",
-        "tools/preparar-maquina.sh": "39d7b0317076a235",
-        "tools/py.sh": "18298c84b1a0e22e"
+        "AGENTS.md#maquina": "0250c74aafa18dee",
+        "AGENTS.md#maquina@kit": "0250c74aafa18dee",
+        "tools/preparar-maquina.sh": "4d24fffda8bd250f",
+        "tools/py.sh": "18298c84b1a0e22e",
+        "docs/kit/maquina.md": "7e7c25fdab74d23b"
+      }
+    },
+    "combinados": {
+      "versao": 2,
+      "arquivos": {
+        "AGENTS.md#combinados": "ec56047fd929185b",
+        "AGENTS.md#combinados@kit": "ec56047fd929185b",
+        "tools/combinados.py": "70692ae4443d0073",
+        "tools/qualidade/hooks/pre-commit": "e9c79682dbe48816",
+        "docs/COMBINADOS.json": "0627e78d5bba7dd8",
+        ".claude/settings.json": "mescla",
+        "docs/kit/combinados.md": "a94d24adbc2417a5"
       }
     }
   },

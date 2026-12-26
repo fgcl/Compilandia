@@ -1,0 +1,697 @@
+{
+  "itens": [
+    {
+      "id": "trilha-unica-e-pular",
+      "parte": "trilha e aulas",
+      "o_que": "Trilha única por assunto: Continuar segue a ordem, e toda etapa pode ser pulada",
+      "estado": "vale",
+      "pedido": "e se eu nao quiser fazer algo? por achar chato?",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/TrilhaTest.kt",
+          "texto": "continuarSegueAOrdemEPularAvanca"
+        },
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/NovidadesFlowTest.kt",
+          "texto": "pularMarcaEAvanca"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/content/Trilha.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/screens/TrilhaScreen.kt"
+      ]
+    },
+    {
+      "id": "fazer-com-ajuda",
+      "parte": "trilha e aulas",
+      "o_que": "Fazer com ajuda: exemplo em que a ajuda some aos poucos",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/TrilhaTest.kt",
+          "texto": "fazerComAjudaTiraAAjudaAosPoucos"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/content/Trilha.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/tutor/PerguntasGuiadas.kt"
+      ]
+    },
+    {
+      "id": "seu-compilador",
+      "parte": "trilha e aulas",
+      "o_que": "Em C e o Guia do TP ficam numa trilha só, Seu compilador, com tudo em ordem",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/TrilhaTest.kt",
+          "texto": "seuCompiladorTemTudoEmOrdem"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/content/Trilha.kt"
+      ]
+    },
+    {
+      "id": "glossario-tocavel",
+      "parte": "trilha e aulas",
+      "o_que": "Tocar numa palavra difícil mostra uma explicação curta",
+      "estado": "vale",
+      "pedido": "tambem um jeito de se eu esquecer o que é pela palavra poder clicar como no duolingo",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/GlossarioTest.kt",
+          "texto": "achaSiglasETermosCompostos"
+        },
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/GlossarioTest.kt",
+          "texto": "todoTermoTemDefinicaoCurta"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/content/Glossario.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/GlossarioUi.kt"
+      ]
+    },
+    {
+      "id": "aula-toca-sozinha",
+      "parte": "trilha e aulas",
+      "o_que": "A aula toca sozinha, para na pergunta e pode ser pausada",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/NovidadesFlowTest.kt",
+          "texto": "aulaTocandoSozinhaSegueEParaNaPergunta"
+        },
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/NovidadesFlowTest.kt",
+          "texto": "pausadoNaoAndaSozinho"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/screens/EpisodeScreen.kt"
+      ]
+    },
+    {
+      "id": "clipes-na-revisao",
+      "parte": "revisão",
+      "o_que": "Clipes curtos entram na revisão e mudam a cada vez",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/TrilhaTest.kt",
+          "texto": "clipeDaRevisaoMudaACadaRevisao"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/content/Revisao.kt"
+      ]
+    },
+    {
+      "id": "fabrica-grade-tamanho-fixo",
+      "parte": "fábrica de gramáticas",
+      "o_que": "Fábrica vista de cima, em grade, com blocos de tamanho fixo que não se sobrepõem",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/tutor/FabGramTest.kt",
+          "texto": "blocosSoTemTamanhoFixo"
+        },
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/tutor/FabGramTest.kt",
+          "texto": "nadaSeSobrepoeNaPlanta"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/tutor/FabGram.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/tutor/FabGramPlanta.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/fabgram/PalcoBlocos.kt"
+      ]
+    },
+    {
+      "id": "fabrica-nada-teleporta",
+      "parte": "fábrica de gramáticas",
+      "o_que": "Nada teleporta: todo item anda por esteira e passa por dentro da máquina",
+      "estado": "vale",
+      "pedido": "parece que as máquinas fazem mágica",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/tutor/FabGramTest.kt",
+          "texto": "nadaTeleporta"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/tutor/FabGramCorrida.kt"
+      ]
+    },
+    {
+      "id": "fabrica-ligar-esteiras",
+      "parte": "fábrica de gramáticas",
+      "o_que": "O jogador desenha as esteiras, e isso muda a planta",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/FabGramFlowTest.kt",
+          "texto": "desenharEsteiraMudaAPlanta"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/fabgram/FabGramEditor.kt"
+      ]
+    },
+    {
+      "id": "fabrica-girar-maquina",
+      "parte": "fábrica de gramáticas",
+      "o_que": "Dá para girar a máquina em um quarto de volta",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/tutor/FabGramTest.kt",
+          "texto": "girarDaUmQuartoDeVolta"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/tutor/FabGram.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/fabgram/FabGramEditor.kt"
+      ]
+    },
+    {
+      "id": "fabrica-maquina-por-papel",
+      "parte": "fábrica de gramáticas",
+      "o_que": "Máquinas diferentes entre si: o modelo segue o papel da regra",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/tutor/FabGramTest.kt",
+          "texto": "modeloSegueOPapelDaRegra"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/tutor/FabGram.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/fabgram/Maquinas.kt"
+      ]
+    },
+    {
+      "id": "fabrica-gramatica-das-maquinas",
+      "parte": "fábrica de gramáticas",
+      "o_que": "A gramática sai das máquinas que o jogador montou",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/fabrica/ConteudoFabricaTest.kt",
+          "texto": "aGramaticaSaiDasMaquinas"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/tutor/FabGram.kt"
+      ]
+    },
+    {
+      "id": "fabrica-frase-errada",
+      "parte": "fábrica de gramáticas",
+      "o_que": "Frase errada é recusada, e a fábrica mostra a frase certa mais perto",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/FabGramFlowTest.kt",
+          "texto": "fraseErradaMostraAMaisPerto"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/tutor/FabGramCorrida.kt"
+      ]
+    },
+    {
+      "id": "fabrica-visual-metal",
+      "parte": "fábrica de gramáticas",
+      "o_que": "Visual da fábrica no pacote Metal",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonMain/kotlin/com/compilandia/ui/fabgram/CoresPacotes.kt",
+          "texto": "val pacote: Pacote = Pacotes.METAL"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/fabgram/CoresPacotes.kt"
+      ]
+    },
+    {
+      "id": "fabrica-animacao-das-maquinas",
+      "parte": "fábrica de gramáticas",
+      "o_que": "Cada máquina tem a própria animação",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/FabricaAnimacaoTest.kt",
+          "texto": "animacaoDeCadaMaquina"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/fabgram/Maquinas.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/fabgram/Maquinas2.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/fabgram/Desenhos.kt"
+      ]
+    },
+    {
+      "id": "sala-moveis-abrem",
+      "parte": "sala e campus",
+      "o_que": "Os móveis da sala abrem as ferramentas: quadro o Mapa, tela o Laboratório, mural a Loja",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/FlowTest.kt",
+          "texto": "moveisAbremAsFerramentas"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/room/RoomMoveis.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/room/art/SalaDeAulaMoveis.kt"
+      ]
+    },
+    {
+      "id": "sala-loja-aparece",
+      "parte": "sala e campus",
+      "o_que": "Tudo o que se compra na loja aparece desenhado na sala",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/SalaDesenhadaTest.kt",
+          "texto": "todoItemDaLojaTemDesenho"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/room/SalaDesenhada.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/room/art/MoveisArte.kt"
+      ]
+    },
+    {
+      "id": "sala-poucos-botoes",
+      "parte": "sala e campus",
+      "o_que": "Sala com poucos botões: a gaveta Jogar guarda os jogos",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/NovidadesFlowTest.kt",
+          "texto": "gavetaJogarAbreACorrida"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/room/RoomScreen.kt"
+      ]
+    },
+    {
+      "id": "abertura-campus",
+      "parte": "sala e campus",
+      "o_que": "Ao abrir o app, a câmera desce do campus até a sala",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonMain/kotlin/com/compilandia/ui/room/AberturaDoCampus.kt",
+          "texto": "fun AberturaDoCampus(onFim: () -> Unit)"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/room/AberturaDoCampus.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/room/art/Campus.kt"
+      ]
+    },
+    {
+      "id": "professor-na-sala",
+      "parte": "sala e campus",
+      "o_que": "Professor careca em papel recortado na sala, com o bordão Alegria e contentamento!",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonMain/kotlin/com/compilandia/ui/room/ProfessorNaSala.kt",
+          "texto": "fun ProfessorNaSala("
+        },
+        {
+          "arquivo": "composeApp/src/commonMain/textos/pt/ui.xml",
+          "texto": "Alegria e contentamento!"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/room/ProfessorNaSala.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/cast/art/ProfessorRecortado.kt"
+      ]
+    },
+    {
+      "id": "sala-crucifixo",
+      "parte": "sala e campus",
+      "o_que": "Crucifixo na parede da sala",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonMain/kotlin/com/compilandia/ui/room/art/SalaDeAulaMoveis.kt",
+          "texto": "fun DrawScope.crucifixo("
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/room/art/SalaDeAulaMoveis.kt"
+      ]
+    },
+    {
+      "id": "bancada-montar-e-consertar",
+      "parte": "jogos da bancada",
+      "o_que": "Bancada do Byte: montar, rodar, ver onde quebra e consertar, com dica que aponta uma linha só",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/engine/BancadaTest.kt",
+          "texto": "terceiraDicaApontaUmaLinhaSo"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/bancada/Bancada.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/engine/Bancada.kt"
+      ]
+    },
+    {
+      "id": "robo-mips",
+      "parte": "jogos da bancada",
+      "o_que": "Jogo Robô MIPS, com fases que têm resposta feita de cartas",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/engine/BancadaTest.kt",
+          "texto": "todaFaseMipsTemRespostaFeitaDeCartas"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/bancada/RoboMipsJogo.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/engine/Bancada.kt"
+      ]
+    },
+    {
+      "id": "trilho-lexico",
+      "parte": "jogos da bancada",
+      "o_que": "Jogo do trilho que o jogador constrói (Floresta Léxica)",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/engine/BancadaTest.kt",
+          "texto": "todaFaseDoTrilhoTemResposta"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/bancada/TrilhoJogo.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/engine/Bancada.kt"
+      ]
+    },
+    {
+      "id": "byte-com-a-pilha",
+      "parte": "jogos da bancada",
+      "o_que": "Jogo do Byte com a pilha (Templo Top-Down)",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/engine/BancadaSintaxeTest.kt",
+          "texto": "todaFasePilhaTemTabelaDaProvaQuePassa"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/bancada/PilhaJogo.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/engine/BancadaSintaxe.kt"
+      ]
+    },
+    {
+      "id": "guindaste",
+      "parte": "jogos da bancada",
+      "o_que": "Jogo do guindaste empilha-reduz (Fortaleza Bottom-Up)",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/engine/BancadaSintaxeTest.kt",
+          "texto": "todaFaseGuindasteTemProgramaQuePassa"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/bancada/GuindasteJogo.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/engine/BancadaSintaxe.kt"
+      ]
+    },
+    {
+      "id": "carteiro-do-escopo",
+      "parte": "jogos da bancada",
+      "o_que": "Jogo Carteiro do escopo (Cidade Semântica), dentro da trilha",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/engine/CarteiroTest.kt",
+          "texto": "carteiroEntraNaTrilha"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/bancada/CarteiroJogo.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/engine/BancadaSemantica.kt"
+      ]
+    },
+    {
+      "id": "laboratorio-bison",
+      "parte": "laboratório",
+      "o_que": "Laboratório Bison/Yacc, com a árvore que cresce junto com a pilha",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/LabBisonFlowTest.kt",
+          "texto": "aArvoreCresceComAPilha"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/lab/LabBisonScreen.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/lab/LabBisonAbas.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/engine/MiniBison.kt"
+      ]
+    },
+    {
+      "id": "retomada-ao-voltar",
+      "parte": "revisão",
+      "o_que": "Quem volta depois de dois dias vê uma retomada",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/RevisaoTest.kt",
+          "texto": "retomadaSoDepoisDeDoisDias"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/content/Revisao.kt"
+      ]
+    },
+    {
+      "id": "revisao-troca-formato",
+      "parte": "revisão",
+      "o_que": "A revisão troca de formato para lembrar sem repetir",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/TrilhaTest.kt",
+          "texto": "trilhaCompletaEsquecidaOfereceRevisaoQueTrocaDeFormato"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/content/Revisao.kt"
+      ]
+    },
+    {
+      "id": "revisao-por-ideia",
+      "parte": "revisão",
+      "o_que": "A revisão é por ideia, não por assunto",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/RevisaoTest.kt",
+          "texto": "ideiaComecaComAMemoriaDoAssuntoEMudaSozinha"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/content/Revisao.kt"
+      ]
+    },
+    {
+      "id": "lembrete-no-celular",
+      "parte": "revisão",
+      "o_que": "Lembrete no celular só quando há revisão pendente, com texto que varia",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/RevisaoTest.kt",
+          "texto": "lembreteSoComRevisaoPendenteETrocaDeTexto"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/content/Revisao.kt"
+      ]
+    },
+    {
+      "id": "tela-larga",
+      "parte": "app inteiro",
+      "o_que": "Todas as telas funcionam em janela larga, sem botão esticado",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/TelaLargaTest.kt",
+          "texto": "todasAsTelasEmJanelaLarga"
+        },
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/BotaoEsticadoTest.kt",
+          "texto": "nenhumBotaoEsticadoEmTelaLarga"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/Janela.kt"
+      ]
+    },
+    {
+      "id": "app-em-ingles",
+      "parte": "app inteiro",
+      "o_que": "App traduzido para o inglês, com todo texto coberto",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/TextosTest.kt",
+          "texto": "todaChaveTemIngles"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/textos/Txt.kt"
+      ]
+    },
+    {
+      "id": "professor-no-lugar-do-byte",
+      "parte": "app inteiro",
+      "o_que": "O professor substitui o Byte no jogo inteiro, com falas e voz",
+      "estado": "falta",
+      "provas": [],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/screens/EpisodeScreen.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/screens/SettingsScreen.kt"
+      ]
+    },
+    {
+      "id": "temas-nos-ajustes",
+      "parte": "app inteiro",
+      "o_que": "Cinco temas nos Ajustes, e é o tema escolhido que define as cores do app",
+      "estado": "vale",
+      "pedido": "isso o tema que define",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonMain/kotlin/com/compilandia/ui/screens/SettingsScreen.kt",
+          "texto": "testTag(\"tema-${t.name.lowercase()}\")"
+        },
+        {
+          "arquivo": "composeApp/src/commonMain/kotlin/com/compilandia/ui/Theme.kt",
+          "texto": "OFICINA("
+        },
+        {
+          "arquivo": "composeApp/src/commonMain/kotlin/com/compilandia/ui/Theme.kt",
+          "texto": "CLARO("
+        },
+        {
+          "arquivo": "composeApp/src/commonMain/kotlin/com/compilandia/ui/Theme.kt",
+          "texto": "SEPIA("
+        },
+        {
+          "arquivo": "composeApp/src/commonMain/kotlin/com/compilandia/ui/Theme.kt",
+          "texto": "NOITE_AMBAR("
+        },
+        {
+          "arquivo": "composeApp/src/commonMain/kotlin/com/compilandia/ui/Theme.kt",
+          "texto": "CONTRASTE("
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/screens/SettingsScreen.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/Theme.kt"
+      ]
+    },
+    {
+      "id": "fim-do-diario",
+      "parte": "trilha e aulas",
+      "o_que": "Sem Diário: o fim da aula pergunta qual cena ficou confusa, e as anotações antigas ficam nos Ajustes",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonMain/kotlin/com/compilandia/ui/screens/EpisodeScreen.kt",
+          "texto": "private fun CenaConfusa("
+        },
+        {
+          "arquivo": "composeApp/src/commonMain/kotlin/com/compilandia/ui/screens/EpisodeScreen.kt",
+          "texto": "app.learner.naoEntendiFala("
+        },
+        {
+          "arquivo": "composeApp/src/commonMain/kotlin/com/compilandia/ui/screens/SettingsScreen.kt",
+          "texto": "tx(\"diario_ver\")"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/screens/EpisodeScreen.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/screens/SettingsScreen.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/screens/ToolScreens.kt"
+      ]
+    },
+    {
+      "id": "aulas-longas-em-quatro-partes",
+      "parte": "trilha e aulas",
+      "o_que": "Aula básica longa: por que existe, primeiro exemplo, receita e segundo exemplo com perguntas",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/desktopTest/kotlin/com/compilandia/AulaExtrasTest.kt",
+          "texto": "todaAulaTemAsQuatroPartes"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/content/episodes/EpLongas.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/content/episodes/EpLongas2.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/screens/EpisodeScreen.kt"
+      ]
+    },
+    {
+      "id": "fabrica-de-frases",
+      "parte": "jogos da bancada",
+      "o_que": "Fábrica de frases: ligar as máquinas (regras) e ver as frases que saem; frase com dois jeitos mostra as duas árvores",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/engine/BancadaSintaxeTest.kt",
+          "texto": "somaAmbiguaMostraAsDuasArvores"
+        },
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/engine/BancadaSintaxeTest.kt",
+          "texto": "todaFaseFabricaTemRespostaQuePassa"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/bancada/FabricaJogo.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/engine/BancadaSintaxe.kt"
+      ]
+    },
+    {
+      "id": "agora-roda-no-fim",
+      "parte": "jogos da bancada",
+      "o_que": "Jogos de classificar terminam com Agora roda: o motor executa a resposta da pessoa passo a passo",
+      "estado": "vale",
+      "provas": [
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/engine/ReacoesTest.kt",
+          "texto": "porteiroMostraPrimeiroOQueAPessoaErrou"
+        },
+        {
+          "arquivo": "composeApp/src/commonTest/kotlin/com/compilandia/engine/ReacoesTest.kt",
+          "texto": "esteiraRodaAteOMips"
+        }
+      ],
+      "arquivos": [
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/games/Reacao.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/engine/Reacoes.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/games/GamesLexical.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/games/GamesGrammar.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/games/GamesLR.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/games/GamesSemantic.kt",
+        "composeApp/src/commonMain/kotlin/com/compilandia/ui/games/GamesV2.kt"
+      ]
+    }
+  ]
+}

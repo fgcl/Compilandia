@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Trava do git, para qualquer ferramenta: barra o commit que perde algo que o dono aprovou (docs/COMBINADOS.json).
+# Liga com: git config core.hooksPath tools/qualidade/hooks
+raiz="$(git rev-parse --show-toplevel)" || exit 0
+[ -f "$raiz/tools/combinados.py" ] || exit 0
+exec "$raiz/tools/py.sh" "$raiz/tools/combinados.py" --commit

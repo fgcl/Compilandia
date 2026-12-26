@@ -1,0 +1,18 @@
+# AGENTS.md: Compilandia
+
+Vale para qualquer agente; `CLAUDE.md` e `GEMINI.md` só importam este arquivo. O arquivo antigo se perdeu sem nunca ter ido
+para o git; este foi refeito em 26/12/2026 a partir do que está em `docs/`.
+
+- Escreva em português do Brasil. Commit com o porquê a cada passo que funciona; push do ramo de trabalho, nunca `--force`.
+- Compilandia é um jogo Kotlin Multiplatform (Android, desktop e navegador) que ensina Compiladores a quem acha o assunto difícil.
+- Antes de mudar algo, leia as `<restricoes>` de `docs/PROMPT-TRABALHO.md`: textos nas duas línguas, voz, glifos e largura dos botões.
+- O que falta fazer: `docs/TAREFAS.md`. Gosto do dono: `.ar-board/taste.md`.
+- O `.gitignore` ignora `*.md`: documento novo só entra no git com `git add -f`.
+
+<!-- kit:maquina v2 -->
+- Outra máquina: na primeira vez, `bash tools/preparar-maquina.sh`. Sem caminho absoluto em arquivo versionado; Python dos hooks via `tools/py.sh`. Chave do APK e JDK: `docs/kit/maquina.md`.
+<!-- /kit:maquina -->
+
+<!-- kit:combinados v2 -->
+- Nada que funciona some, muda de lugar ou fica escondido sem o dono dizer sim antes. O que ele aprovou está em `docs/COMBINADOS.json`: antes de refazer uma parte, rode `tools/py.sh tools/combinados.py <parte>` e confira item por item. Aprovou algo novo: anote lá na mesma mudança. O git barra o commit que perde um item; nunca use `--no-verify` nem afrouxe a trava. Detalhe: `docs/kit/combinados.md`.
+<!-- /kit:combinados -->
