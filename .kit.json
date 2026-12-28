@@ -60,6 +60,13 @@
         ".claude/settings.json": "mescla",
         "docs/kit/combinados.md": "a94d24adbc2417a5"
       }
+    },
+    "regras-do-dono": {
+      "versao": 1,
+      "arquivos": {
+        "AGENTS.md#regras-do-dono": "c7e376e1b9866c80",
+        "AGENTS.md#regras-do-dono@kit": "c7e376e1b9866c80"
+      }
     }
   },
   "stack": "kmp",
