@@ -67,6 +67,16 @@
         "AGENTS.md#regras-do-dono": "c7e376e1b9866c80",
         "AGENTS.md#regras-do-dono@kit": "c7e376e1b9866c80"
       }
+    },
+    "impacto": {
+      "versao": 1,
+      "arquivos": {
+        "AGENTS.md#impacto": "3b01a5a266b5ee88",
+        "AGENTS.md#impacto@kit": "3b01a5a266b5ee88",
+        "tools/impacto.py": "bfdf2b53f430a1ee",
+        ".claude/settings.json": "mescla",
+        "docs/kit/impacto.md": "debc749044640cd2"
+      }
     }
   },
   "stack": "kmp",

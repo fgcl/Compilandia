@@ -32,3 +32,7 @@ Cópia das regras do dono. Não mude aqui: a próxima atualização troca este b
 - Antes de refazer uma parte, releia o que já foi aprovado nela (`docs/COMBINADOS.json`, `.ar-board/taste.md`, `AGENTS.md`) e confira item por item. Resumo de conversa não substitui os arquivos.
 - Pedido novo que briga com algo aprovado: pare e pergunte qual vale.
 <!-- /kit:regras-do-dono -->
+
+<!-- kit:impacto v1 -->
+- Que testes a mudança alcança: `tools/py.sh tools/impacto.py --testes`. O mapa de quem usa o arquivo aparece sozinho ao abri-lo; o que a sua troca deixou sem uso sai na mesma mudança. O que ele não enxerga e o fim da mudança: `docs/kit/impacto.md`.
+<!-- /kit:impacto -->

@@ -11,6 +11,17 @@
             "statusMessage": "Conferindo o código novo"
           }
         ]
+      },
+      {
+        "matcher": "Read|Edit|Write|MultiEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/tools/py.sh \"$CLAUDE_PROJECT_DIR\"/tools/impacto.py --hook",
+            "timeout": 20,
+            "statusMessage": "Vendo quem usa este arquivo"
+          }
+        ]
       }
     ],
     "SessionStart": [
@@ -35,6 +46,16 @@
             "statusMessage": "Lembrando o que o dono aprovou"
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/tools/py.sh \"$CLAUDE_PROJECT_DIR\"/tools/impacto.py --hook",
+            "timeout": 20,
+            "statusMessage": "Lendo o mapa do código"
+          }
+        ]
       }
     ],
     "PreToolUse": [
@@ -46,6 +67,30 @@
             "command": "\"$CLAUDE_PROJECT_DIR\"/tools/py.sh \"$CLAUDE_PROJECT_DIR\"/tools/combinados.py --hook",
             "timeout": 10,
             "statusMessage": "Conferindo os combinados"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/tools/py.sh \"$CLAUDE_PROJECT_DIR\"/tools/impacto.py --hook",
+            "timeout": 20,
+            "statusMessage": "Procurando o que ficou sem uso"
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/tools/py.sh \"$CLAUDE_PROJECT_DIR\"/tools/impacto.py --hook",
+            "timeout": 20,
+            "statusMessage": "Procurando o que ficou sem uso"
           }
         ]
       }
