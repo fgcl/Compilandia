@@ -62,10 +62,10 @@
       }
     },
     "regras-do-dono": {
-      "versao": 1,
+      "versao": 2,
       "arquivos": {
-        "AGENTS.md#regras-do-dono": "c7e376e1b9866c80",
-        "AGENTS.md#regras-do-dono@kit": "c7e376e1b9866c80"
+        "AGENTS.md#regras-do-dono": "1a0b7a060e1ac820",
+        "AGENTS.md#regras-do-dono@kit": "1a0b7a060e1ac820"
       }
     },
     "impacto": {
